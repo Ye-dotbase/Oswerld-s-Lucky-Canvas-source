@@ -1,0 +1,13 @@
+{
+  "name": "Oswerld's Lucky Canvas",
+  "shortName": "Lucky Canvas",
+  "subtitle": "Paint your luck into existence",
+  "description": "A monochrome idle game where Oswerld the Lucky Rabbit paints canvases to uncover luck, memories, and forgotten origins. Serene, painterly, and hauntingly beautiful.",
+  "shortDescription": "A monochrome idle game about luck, paint, and forgotten memories",
+  "primaryCategory": "games",
+  "tags": ["idle", "game", "art", "narrative", "lucky"],
+  "splashBackgroundColor": "#0f1419",
+  "tagline": "Every stroke remembers",
+  "requiredChains": ["eip155:8453", "eip155:1"],
+  "shareButtonTitle": "See My Canvas"
+}
